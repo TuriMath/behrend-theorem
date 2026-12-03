@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+eab1db3674b1a006847c7364fb2f6bdb9638b95fae0b58abff25d3e10862d41c  Theorems/Behrend/A.lean
+b869a0f721aa453ec4bc8180d8a415c8b11b791b714fa6465114eeceb835d5c7  Theorems/Behrend/B.lean
+b2f3e93369bb705caaa549feaa21a8505f9c675d699ab226b0d7d6f6c17f7b45  Theorems/Behrend/Equiv.lean
