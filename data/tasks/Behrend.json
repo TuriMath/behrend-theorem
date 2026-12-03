@@ -1,0 +1,14 @@
+{
+  "slug": "Behrend",
+  "issue": "TuriMath/behrend-theorem#1",
+  "tier": 3,
+  "source": "Behrend 1935, J. London Math. Soc. s1-10, 42-44 (Wikipedia: Behrend's theorem); proof via a weighted LYM inequality (Erdos-style random chain) and Mertens-type bounds",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Stirling.le_factorial_stirling", "Chebyshev.theta_le_log4_mul_x", "Nat.factorization_factorial", "Nat.prod_factorization_pow_eq_self", "Nat.sq_mul_squarefree_of_pos", "Nat.prod_primeFactors_of_squarefree", "sum_Ioo_inv_sq_le", "Real.log_le_sub_one_of_pos"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proof plan: (1) Mertens 1 from Legendre + Chebyshev theta <= n log 4; (2) Mertens 2 upper bound by induction (discrete Abel summation); (3) weighted LYM inequality on squarefree primitive sets by induction on number of prime factors (Lym.lean); (4) Stirling gives T^k/k! <= 2e^T/sqrt T; (5) a = b^2 c reduction with sum 1/b^2 <= 2. Took T = loglog n + c as a free upper bound for sum 1/p, so no lower Mertens bound is needed. No hypotheses added; C = 4 e^c, N = 16."
+}

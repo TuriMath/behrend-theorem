@@ -2,3 +2,7 @@
 import Theorems.Behrend.A
 import Theorems.Behrend.B
 import Theorems.Behrend.Equiv
+import Theorems.Behrend.Poisson
+import Theorems.Behrend.Mertens
+import Theorems.Behrend.Lym
+import Theorems.Behrend.Proof
